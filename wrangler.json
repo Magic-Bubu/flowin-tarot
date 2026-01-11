@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "flowin-tarot",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "62a41769-a8ad-46b8-9a72-194959760ad8",
+			"database_name": "flowin-tarot-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
